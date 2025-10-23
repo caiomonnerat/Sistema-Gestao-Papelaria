@@ -1,0 +1,64 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <servlet>
+        <servlet-name>CategoriaServlet</servlet-name>
+        <servlet-class>com.sistemamvc.controller.categoria.CategoriaServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CategoriaServlet</servlet-name>
+        <url-pattern>/categorias</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ProdutoServlet</servlet-name>
+        <servlet-class>com.sistemamvc.controller.produto.ProdutoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProdutoServlet</servlet-name>
+        <url-pattern>/produtos</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UsuarioServlet</servlet-name>
+        <servlet-class>com.sistemamvc.controller.usuario.UsuarioServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UsuarioServlet</servlet-name>
+        <url-pattern>/usuarios</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>PedidoServlet</servlet-name>
+        <servlet-class>com.sistemamvc.controller.pedido.PedidoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>PedidoServlet</servlet-name>
+        <url-pattern>/pedidos</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ItemPedidoServlet</servlet-name>
+        <servlet-class>com.sistemamvc.controller.pedido.ItemPedidoServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ItemPedidoServlet</servlet-name>
+        <url-pattern>/itensPedido</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>FornecedorServlet</servlet-name>
+        <servlet-class>com.sistemamvc.controller.fornecedor.FornecedorServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FornecedorServlet</servlet-name>
+        <url-pattern>/fornecedores</url-pattern>
+    </servlet-mapping>
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
